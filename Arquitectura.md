@@ -47,7 +47,7 @@ Entonces, las carpetas tienen los siguientes objetivos:
 * `modules\[module]\infra\repositories` Aquí se definen los repositorios que necesitamos para obtener los datos de los servicios (implementan las interfaces de `\domain\repositories`, y utilizan los dto´s de `\infra\dto`.
 * `modules\[module]\infra\components\views\components` Componentes gráficos que interactúan con nuestros modelos y servicios.
 
-# Arquitectura FrontEnd
+# FrontEnd
 
 Vamos a aplicar el **patron hexagonal** en nuestro proyecto. Este patrón aísla por capas el dominio de la comunicación con los otros actores (usuario y backend). En este contexto, utilizaremos la siguiente estructura de carpetas:
 
