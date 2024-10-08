@@ -36,22 +36,13 @@ Vamos a aplicar el patron hexagonal en nuestro proyecto. Este patrón aísla por
 
 Entonces, las carpetas tienen los siguientes objetivos:
 
-— modules\[module] corresponde al modulo funcional del negocio, por ejemplo, marketing, usuarios, empresas, geo, proyectos, etc.
-
-— modules\[module]\application\controller controladores y los endpoints que implementan.
-
-— modules\[module]\application\dto Todos los dto con los que se interactúa con el exterior.
-
-— modules\[module]\domain\entities Clases tipo entity que referencian a tablas en la base de datos relacional.
-
-— modules\[module]\domain\incomming Tipos e interfaces relacionados con los repositorios los que se encargan de traer datos de un servicio web, de una base de datos o de un archivo.
-
-— modules\[module]\domain\services Un servicio es responsable de interactuar con los modelos y realizar acciones en ellos. Por ejemplo, para obtener las solicitudes de campaña o darles curso.
-
-— modules\[module]\infra\dto Todos los dto que recibimos de un repositorio.
-
-— modules\[module]\infra\instances Hemos creado instancias concretas para nuestros clientes y repositorios. Puedes ver como el punto de entrada de tu sistema.
-
-— modules\[module]\infra\repositories Aquí se definen los repositorios que necesitamos para obtener los datos de los servicios (implementan las interfaces de \domain\repositories, y utilizan los dto´s de \infra\dto.
-
-— modules\[module]\infra\components\views\components Componentes gráficos que interactúan con nuestros modelos y servicios.
+* modules\[module] corresponde al modulo funcional del negocio, por ejemplo, marketing, usuarios, empresas, geo, proyectos, etc.
+* modules\[module]\application\controller controladores y los endpoints que implementan.
+* modules\[module]\application\dto Todos los dto con los que se interactúa con el exterior.
+* modules\[module]\domain\entities Clases tipo entity que referencian a tablas en la base de datos relacional.
+* modules\[module]\domain\incomming Tipos e interfaces relacionados con los repositorios los que se encargan de traer datos de un servicio web, de una base de datos o de un archivo.
+* modules\[module]\domain\services Un servicio es responsable de interactuar con los modelos y realizar acciones en ellos. Por ejemplo, para obtener las solicitudes de campaña o darles curso.
+* modules\[module]\infra\dto Todos los dto que recibimos de un repositorio.
+* modules\[module]\infra\instances Hemos creado instancias concretas para nuestros clientes y repositorios. Puedes ver como el punto de entrada de tu sistema.
+* modules\[module]\infra\repositories Aquí se definen los repositorios que necesitamos para obtener los datos de los servicios (implementan las interfaces de \domain\repositories, y utilizan los dto´s de \infra\dto.
+* modules\[module]\infra\components\views\components Componentes gráficos que interactúan con nuestros modelos y servicios.
